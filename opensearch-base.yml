@@ -266,11 +266,11 @@ instance_groups:
         - platform-shards-and-replica: /var/vcap/jobs/upload_opensearch_config/index-templates/shards-and-replicas-platform.json
         - index-settings: /var/vcap/jobs/upload_opensearch_config/index-templates/index-settings.json
         - index-mappings: /var/vcap/jobs/upload_opensearch_config/index-templates/index-mappings.json
-        - component-index-mappings-base: /var/vcap/jobs/opensearch_templates/component-index-mappings-base.json
-        - component-index-mappings-platform: /var/vcap/jobs/opensearch_templates/component-index-mappings-platform.json
+        - component-index-mappings-base: /var/vcap/jobs/opensearch_templates/config/component-index-mappings-base.json
+        - component-index-mappings-platform: /var/vcap/jobs/opensearch_templates/config/component-index-mappings-platform.json
         index_templates:
-        - index-template: /var/vcap/jobs/opensearch_templates/index-template.json
-        - index-template-platform: /var/vcap/jobs/opensearch_templates/index-template-platform.json
+        - index-template: /var/vcap/jobs/opensearch_templates/config/index-template.json
+        - index-template-platform: /var/vcap/jobs/opensearch_templates/config/index-template-platform.json
     release: opensearch
   - name: opensearch_templates
     consumes: *consumes-opensearch-manager
